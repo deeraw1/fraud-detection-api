@@ -1,0 +1,12 @@
+{
+  "model": "XGBoost",
+  "training_rows": 120000,
+  "test_rows": 30000,
+  "fraud_rate": 0.035,
+  "threshold": 0.1709,
+  "metrics": {
+    "auc_roc": 1.0,
+    "auc_pr": 0.9996,
+    "threshold": 0.1709
+  }
+}

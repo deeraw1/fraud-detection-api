@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.env
+venv/
+.venv/
+train_log.txt
